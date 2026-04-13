@@ -25,6 +25,7 @@ The scanner uses the Python `socket` module to interact directly with the TCP/IP
 
 ### B. Service Detection (Banner Grabbing)
 Once a port is found open, the scanner sends a small probe. The response (the "Banner") is captured to identify the software name and version.
+
 *Example:* Identifying `Apache/2.4.58` on Port 80.
 
 ### C. Mandatory SSL/TLS Security
